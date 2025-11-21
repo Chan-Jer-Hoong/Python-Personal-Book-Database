@@ -1,0 +1,19 @@
+9781785785719,Yasha Levine,Surveillance Valley,Icon Books,Politics,2019,02-01-2020,read
+9780241976630,John Maeda,How to Speak Machine,Portfolio UK,Artificial Intelligence,2019,02-01-2020,to-read
+9781119055808,Andre De Vries,R For Dummies,John Wiley,Programming,2015,12-08-2016,read
+9780062018205,Dan Ariely,Predictably Irrational,Harper Collins,Psychology,2010,03-06-2019,read
+9780008327613,John Walsh,The Globalist,Harper Collins,Biography & Autobiography,2019,11-05-2021,to-read
+9780525538349,John Doerr,Measure What Matters,Penguin LCC,Management,2018,21-09-2022,to-read
+9780807092156,Viktor Frankl,Man's Search for Meaning,Random House,Philosophy,2019,30-08-2021,to-read
+9879925989938,Jasper Flynn,Whispers of the Quantum Realm,Physics Education,Physics,2019,05-20-2021,read
+7360481164805,Maya Rodriguez,Shadows in the Boardroom,Executive Publications,Business and Management,2018,08-02-2020,read
+2338213108723,Serena Chen,Sculpting Dreams: An Artist's Journey,Canvas Creations,Arts and Creativity,2017,09-30-2019,read
+3724641297180,Miles Sullivan,The Enigma of Existence,Enigmatic Press,Philosophy,2020,06-25-2022,to-read
+6482775915143,Harper Thompson,Dancing with Time,Temporal Tales Publishing,Science Fiction,2015,03-14-2018,read
+7882941566609,Leo Ramirez,Leadership Alchemy,Executive Essence Press,Business and Management,2019,10-05-2021,read
+5914619152567,Zoe Mitchell,The Garden of Ethical Dilemmas,Ethos Books,Ethics,2021,02-22-2023,to-read
+4956779724901,Felix Taylor,Notes from the Technological Abyss,TechnoTomes Publishing,Technology and Society,2018,10-05-2020,read
+5010595923425,Isabella Hayes,Beyond the Binary Code,TechTome Publishing,Computer Science,2020,09-15-2023,to-read
+0924489006688,Liam Cooper,Quantum Quandaries,Quanta Books,Physics,2021,07-17-2023,to-read
+2038792548090,Noah Patel,The Algorithmic Paradox,ByteBooks,Artificial Intelligence,2016,11-12-2019,read
+9737383506434,Penelope Garcia,The Galactic Diplomat,Cosmic Chronicles Publishing,Science Fiction,2014,05-29-2017,read
